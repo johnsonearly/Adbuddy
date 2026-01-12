@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Send, Users } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
@@ -43,7 +44,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in" style={{ animationDelay: '0.3s' }}>
             <Button variant="hero" size="xl" className="w-full sm:w-auto">
               <Send className="w-5 h-5" />
-              Get Started on Telegram
+             <Link to = "https://t.me/adbuddy_bot"> Get Started on Telegram</Link>
             </Button>
             <Button variant="hero-outline" size="xl" className="w-full sm:w-auto">
               <Users className="w-5 h-5" />
@@ -52,7 +53,7 @@ const Hero = () => {
           </div>
 
           {/* Social proof hint */}
-          <div className="mt-12 flex items-center justify-center gap-6 text-primary-foreground/70 text-sm animate-fade-in" style={{ animationDelay: '0.4s' }}>
+          {/* <div className="mt-12 flex items-center justify-center gap-6 text-primary-foreground/70 text-sm animate-fade-in" style={{ animationDelay: '0.4s' }}>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
               <span>100+ Channels</span>
@@ -62,7 +63,7 @@ const Hero = () => {
               <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
               <span>50+ Advertisers</span>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
 

@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Send, Users } from "lucide-react";
-
+import { Link } from "react-router-dom";
 const FinalCTA = () => {
   return (
     <section className="section-padding gradient-hero relative overflow-hidden">
@@ -28,10 +28,13 @@ const FinalCTA = () => {
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button variant="hero" size="xl" className="w-full sm:w-auto">
+            <Button variant="hero" size="xl" className="w-full sm:w-auto" >
+            
               <Send className="w-5 h-5" />
-              Join on Telegram
+              
+             <Link to = "https://t.me/adbuddy_bot"> Join on Telegram</Link>
             </Button>
+            
             <Button variant="hero-outline" size="xl" className="w-full sm:w-auto">
               <Users className="w-5 h-5" />
               Become a Channel Partner

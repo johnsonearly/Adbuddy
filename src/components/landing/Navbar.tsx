@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Send, Menu, X } from "lucide-react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -37,7 +38,8 @@ const Navbar = () => {
             </Button>
             <Button variant="telegram" size="sm">
               <Send className="w-4 h-4" />
-              Get Started
+              <Link to = "https://t.me/adbuddy_bot">
+              Get Started</Link>
             </Button>
           </div>
 
@@ -69,7 +71,8 @@ const Navbar = () => {
                 </Button>
                 <Button variant="telegram" size="sm" className="justify-center">
                   <Send className="w-4 h-4" />
-                  Get Started
+                  <Link to = "https://t.me/adbuddy_bot">
+                  Get Started</Link>
                 </Button>
               </div>
             </div>

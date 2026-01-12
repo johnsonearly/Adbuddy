@@ -44,7 +44,7 @@ const ReferralPromo = () => {
                 Earn While You Grow
               </h2>
               <p className="text-lg text-foreground/80 mb-8 max-w-2xl">
-                AdBuddy rewards users who invite others. Share your link, stack your points, and cash out.
+                AdBuddy rewards users who invite others. Share your link, stack your points, and cash out. Ends March 1st 2026
               </p>
 
               {/* Features */}
