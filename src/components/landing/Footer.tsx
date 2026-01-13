@@ -1,4 +1,5 @@
 import { Send, Mail } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -24,8 +25,9 @@ const Footer = () => {
               href="#"
               className="flex items-center gap-2 text-background/70 hover:text-background transition-colors"
             >
+              
               <Send className="w-4 h-4" />
-              Telegram Bot
+           <Link to = "https://t.me/adbuddy_bot">   Telegram Bot</Link>
             </a>
             <a
               href="mailto:innovationteams24@gmail.com"

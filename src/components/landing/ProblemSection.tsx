@@ -68,7 +68,7 @@ const ProblemSection = () => {
 
           {/* Solution card */}
           <div className="p-6 rounded-2xl gradient-primary text-primary-foreground flex flex-col justify-center">
-            <div className="w-12 h-12 rounded-xl bg-primary-foreground/20 flex items-center justify-center mb-4">
+            <div className="w-12 h-12 rounded-xl bg-primary-foreground/20 flex items-center justify-center mb-4 ">
               <CheckCircle className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold mb-2">
